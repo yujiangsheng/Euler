@@ -1,0 +1,10 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix euler: <http://example.org/euler/math#> .
+
+euler:KnowledgeShape a sh:NodeShape ;
+    sh:targetClass euler:MathematicalConcept ;
+    sh:property [
+        sh:path euler:belongs_to_domain ;
+        sh:minCount 1
+    ] .
+

@@ -1,0 +1,15 @@
+@prefix euler: <http://example.org/euler/math#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+euler:MathematicalConcept a rdfs:Class .
+euler:Definition a rdfs:Class ; rdfs:subClassOf euler:MathematicalConcept .
+euler:Proposition a rdfs:Class ; rdfs:subClassOf euler:MathematicalConcept .
+euler:Theorem a rdfs:Class ; rdfs:subClassOf euler:Proposition .
+euler:Proof a rdfs:Class ; rdfs:subClassOf euler:MathematicalConcept .
+euler:MathematicalSkill a rdfs:Class ; rdfs:subClassOf euler:MathematicalConcept .
+
+euler:depends_on a rdfs:Property .
+euler:uses_technique a rdfs:Property .
+euler:verified_by a rdfs:Property .
+euler:belongs_to_domain a rdfs:Property .
+

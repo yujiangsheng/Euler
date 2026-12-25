@@ -1,0 +1,12 @@
+data_dir: data
+sqlite_path: data/knowledge/euler.db
+max_steps: 8
+max_model_calls: 3
+max_task_seconds: 180
+ollama:
+  base_url: http://localhost:11434
+  model: qwen3.8:27b
+  embedding_model: nomic-embed-text
+  temperature: 0.2
+  timeout_seconds: 300
+
